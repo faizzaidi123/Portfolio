@@ -2,19 +2,19 @@
 
 Personal portfolio website for **Mohd Faiz**, MERN Full Stack Developer based in Delhi NCR, India.
 
-## Tech Stack
-- React.js & Vite
-- Tailwind CSS
-- Framer Motion
-- Lucide React
+## Structure
+- `client/` — React, Vite, Tailwind CSS, Framer Motion, Lucide React frontend
+- `server/` — Express.js backend API for health check & contact inquiries
 
 ## Run Locally
 ```bash
+# Frontend
+cd client
 npm install
 npm run dev
-```
 
-## Production Build
-```bash
-npm run build
+# Backend (optional)
+cd server
+npm install
+npm run dev
 ```
